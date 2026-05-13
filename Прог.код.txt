@@ -1,0 +1,16 @@
+public class Main {
+    public static void main(String[] args) {
+        /*
+           Многострочный комментарий
+        */
+        int a = 5;   // Первое число
+        int b = 7;   // Второе число
+        // Вычисляем сумму
+        int sum = a + b;
+        /*
+         Выводим результат на консоль.
+         */
+        System.out.println("Привет, мир!"); // Приветствие
+        System.out.println("Сумма " + a + " и " + b + " равна " + sum);
+    }
+}
